@@ -1,5 +1,5 @@
 
-# DEG Group 5 Capstone Project
+# BDA Mid-Term Project
 
 ## Team members
 
